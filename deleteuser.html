@@ -1,0 +1,83 @@
+
+<html>
+<head>
+<script>
+ function validate()
+  {
+      var testsearchtype =/^([a-z]|[A-Z]| )*$/;
+      var ChooseSearchType = document.check.searchtype.value;
+	  if(ChooseSearchType == "searchtype" || ChooseSearchType == ""){
+          alert(" Please Enter Search Type");
+		  return false;
+	  }
+	  if(!testsearchtype.test(ChooseSearchType)){
+     	   alert(" Please Enter your Correct Search Type");
+		   return false;
+	  }
+	  var testsearchterm =/^([a-z]|[0-9]| )*$/;
+      var ChooseSearchTerm = document.check.searchterm.value;
+	  if(ChooseSearchTerm == "searchterm" || ChooseSearchTerm == ""){
+          alert(" Please Enter Search Term");
+		  return false;
+	  }
+	  if(!testsearchterm.test(ChooseSearchTerm)){
+     	   alert("Enter your Correct Search Term");
+		   return false;
+	  }
+  }
+</script>
+</head>
+<fieldset>
+ <body>
+  <body bgcolor="black"text="white">
+	
+    <legend><h2><u>Delete User</U></h2></legend>
+	<form  action="deleteuser.php" method="post" name="check" onsubmit="return validate();">
+	<table border="0" width="20px" height="10px" align="center">
+	<br>
+	    <tr>
+		  <td>Choose Delete Type:</td>
+		  <td>
+		    <select name="searchtype">
+			  <option value="searchtype">Select Delete Type</option>
+			 <option value="user_id">user_id</option>
+			<option value="dormnumber">dormnumber</option>
+			<option value="FirstName">FirstName</option>
+			<option value="LastNAME">LastName</option>
+			<option value="Department">Department</option>
+			<option value="Sex">Sex</option>
+			<option value="bookcode">bookcode</option>
+			<option value="booktitle">booktitle</option>
+			<option value="author">author</option>
+			<option value="edition">edition</option>
+			<option value="price">price</option>
+			</select>
+		  </td>
+		</tr>
+		<tr>
+		<td>
+		    Choose Delete Term:</td>
+			<td>
+			   <input name="searchterm" type="text" size="22">
+			</td>
+			</tr>
+			
+		<table boder="0" width="10px" height="100px" align ="center">
+	    <tr>
+		  <td>
+		      <input type="submit" value="Delete"> 
+		  </td>
+		  <td>
+		     <input type ="reset" value="Cancel" style = "margin-left:60px;">
+			 
+		  </td>
+		  <td>
+		  <FORM><INPUT TYPE=button VALUE="Go Back"  style = "margin-left:20px;" onclick=window.history.back()></FORM>
+		  </td>
+		  
+        </tr>
+       </table>		
+     </table>	 
+   </form>
+ </body>
+</html>

@@ -1,0 +1,25 @@
+<html>
+<head>
+<title> delete borrower</title>
+</head>
+<body bgcolor="">
+<h1> Delete borrower</h1>
+<form action="deleteborrower.php" method="post">
+Choose Search Type:<br />
+<select name="searchtype">
+<option value="borrower_id">borrower_id</option>
+<option value="borrow_date">borrow_date</option>
+<option value="due_date">due_date</option>
+<option value="return_date">return_date</option>
+<option value="fine_date">fine-date</option>
+</select>
+<br />
+Enter Search Term:<br />
+<input type="text" name="searchterm">
+<br>
+<input type="submit" value="Delete">
+<input type="reset" value="Clear">
+<FORM><INPUT TYPE=button VALUE="Go Back" onclick=window.history.back()></FORM>
+</form>
+</body>
+</html>

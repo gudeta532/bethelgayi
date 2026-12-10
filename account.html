@@ -1,0 +1,103 @@
+<html>
+<head>
+<script>
+	function validate()
+	{
+		var Username=document.frmlogin.uname.value;
+		var invalid=/\W/; //Alphanumeric characters and Underscore permitted
+		if(Username==""){
+			alert("Enter your username and Password!");
+			return false;
+		}
+		if(invalid.test(Username)){
+			alert("Username contain Invalid characters!");
+			return false;
+		}
+		if(Username.length<6 || Username.length>15){ //username must be 6 - 15 letters length
+			alert("Username must be 6 - 15 characters length!");
+			return false;
+		}
+
+		var Password=document.frmlogin.passwd1.value;
+		invalid=/[\W_]/; //Alphabets and digits only allowed
+		if(Password==""){
+			alert("Enter your password!");
+			return false;
+		}
+		if(Password.length<6 || Password.length>15)
+		{
+			alert("Fill correct Password!");
+			return false;
+		}
+		var testfirstname =/^([a-z]|[A-Z])*$/;
+      var firstname = document.check.firstname.value;
+	  if(firstname == "firstname" || firstname == ""){
+          alert("Enter FirstName");
+		  return false;
+	  }
+	  if(!testfirstname.test(firstname)){
+     	   alert("Enter your Correct firstname");
+		   return false;
+	  }
+	  var testlastname =/^([a-z]|[A-Z])*$/;
+      var lastname = document.check.lastname.value;
+	  if(lastname == "lastname" || lastname == ""){
+          alert("Enter LastName");
+		  return false;
+	  }
+	  if(!testlastname.test(lastname)){
+     	   alert("Enter your Correct lastname");
+		   return false;
+	  }
+        
+      
+	}
+</script>
+</head>
+	<body>
+	<body bgcolor="#aaffssff"text="black">
+	<form name="frmlogin" method="post" action="account.php" onsubmit="return validate()">
+	<table border="0" width="20" height="20" allign="center">
+	 </font></b></br>UserName:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	&nbsp;<br><input type="text" name="Username" maxlength="15" size="32"><br>
+	Password:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	&nbsp;&nbsp;&nbsp;<br><input type="Password"name="Password" maxlength="10"size="32"> <br>
+	Firstname:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	&nbsp;&nbsp;&nbsp;<br><input type="text"name="firstname" maxlength="10"size="32"> <br>
+	Lastname:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	&nbsp;&nbsp;&nbsp;<br><input type="text"name="lastname" maxlength="10"size="32"> <br>
+	
+	usertype<select name="usertype">
+	<option>Choose usertype ..........</option>
+	<option>Internal user</option>
+	<option>External User</option>
+	<option>Adminstrator</option>
+	
+	</select>
+    <br>
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	 <br><input type="submit"name="Submit" value="Create">
+  
+	<input type="reset"name="reset" value="Erase"/>
+	</td></font></b></form>	</tr></td></table>
+</head>
+
+     
+		  
+		  
+        </tr>
+       </table>		
+     </table>	 
+   </form>
+ </body>
+</html>

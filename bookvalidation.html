@@ -1,0 +1,127 @@
+<html>
+<head>
+<script>
+ function validate()
+  {
+      var testbookcode =/^([a-z]|[0-9])*$/;
+      var bookcode = document.check.bookcode.value;
+	  if(bookcode == "bookcode" || bookcode == ""){
+          alert("Enter bookcode");
+		  return false;
+	  }
+	  if(!testbookcode.test(bookcode)){
+     	   alert("Enter your Correct bookcode");
+		   return false;
+	  }
+	   var testbooktitle =/^([a-z]|[A-Z])*$/;
+      var booktitle = document.check.booktitle.value;
+	  if(booktitle == "booktitle" || booktitle == ""){
+          alert("Enter booktitle");
+		  return false;
+	  }
+	  if(!testbooktitle.test(booktitle)){
+     	   alert("Enter your Correct booktitle");
+		   return false;
+	  }
+	  var testauthor =/^([a-z]|[A-Z])*$/;
+      var author = document.check.author.value;
+	  if(author == "author" || author == ""){
+          alert("Enter author");
+		  return false;
+	  }
+	  if(!testauthor.test(author)){
+     	   alert("Enter your Correct author");
+		   return false;
+	  }
+	  var testedition =/^([a-z]|[0-9])*$/;
+      var edition = document.check.edition.value;
+	  if(edition == "edition" || edition == ""){
+          alert("Enter edition");
+		  return false;
+	  }
+	  if(!testedition.test(edition)){
+     	   alert("Enter your Correct edition");
+		   return false;
+	  }
+	  var testprice =/^([0-9])*$/;
+      var price = document.check.price .value;
+	  if(price  == "price " || price  == ""){
+          alert("Enter price ");
+		  return false;
+	  }
+	  if(!testprice .test(price )){
+     	   alert("Enter your Correct price ");
+		   return false;
+	  }
+	  
+  }
+  
+</script>
+</head>
+<fieldset>
+ <body>
+  <body bgcolor="#ooffooff"text="black">
+	
+    <legend><h3><u>Book Registration</U></h3></legend>
+	<form  action="bookform.php" method="post" name="check" onsubmit="return validate();">
+	<table border="0" width="20px" height="10px" align="center">
+	<br>
+	    <tr>
+		  <td>
+		    <font color="black">bookcode</font>
+		  </td>
+		  <td>
+		    <input type="text"  name="bookcode" size="20"/>
+		  </td>
+		</tr>
+		<tr>
+		  <td>
+		     <font color="black">booktitle:</font>
+		  </td>
+		  <td>
+		    <input type="text"  name="booktitle" size="20"/>
+		  </td>
+		</tr>
+		<tr>
+		  <td>
+		     <font color="black">author:</font>
+		  </td>
+		  <td>
+		    <input type="text"  name="author" size="20"/>
+		  </td>
+		</tr>
+		<tr>
+		  <td>
+		     <font color="black">edition:</font>
+		  </td>
+		  <td>
+		    <input type="text"  name="edition" size="20"/>
+		  </td>
+		</tr>
+		<tr>
+		  <td>
+		     <font color="black">price:</font>
+		  </td>
+		  <td>
+		    <input type="text"  name="price" size="20"/>
+		  </td>
+		</tr>
+		
+		  
+		  
+		
+		<table border="0" width="10px" height="100px" align ="center">
+	    <tr>
+		  <td>
+		      <input type="submit" value="Register"> 
+		  </td>
+		  <td>
+		     <input type ="reset" value="Cancel" style = "margin-left:60px;">
+		  </td>
+		  
+        </tr> 
+       </table>		
+     </table>	 
+   </form>
+ </body>
+</html>

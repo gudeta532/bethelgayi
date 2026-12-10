@@ -1,0 +1,58 @@
+
+<html>
+<head>
+<title>Book delete</title>
+<script>
+ function validate()
+  {
+      var testusername =/^([a-z]|[0-9])*$/;
+      var username = document.check.username.value;
+	  if(username == "username" || username == ""){
+          alert("Enter username");
+		  return false;
+	  }
+	  if(!testPassword.test(Password)){
+     	   alert("Enter your Correct Password");
+		   return false;
+	  }
+	   var testPassword =/^([a-z]|[A-Z])*$/;
+      var Password = document.check.Password.value;
+	  if(Password == "Password" || Password == ""){
+          alert("Enter Password");
+		  return false;
+	  }
+	  if(!testPassword.test(Password)){
+     	   alert("Enter your Correct Password");
+		   return false;
+	  }
+	  
+  }
+  
+</script>
+</head>
+<center>
+<body bgcolor="#ddccff65">
+<h1>Account Delete</h1>
+
+<form action="deleteaccount.php" method="post">
+
+Choose Search Type:<br />
+<select name="searchtype">
+<option>Delete account......</option>
+<option>username</option>
+<option>Password</option>
+<option>firstname</option>
+<option>lastname</option>
+<option>usertype</option>
+</select>
+<br />
+Enter Search Term:<br>
+<input type="text" name="searchterm">
+<br><br>
+<input type="submit" value="Delete">
+<INPUT TYPE="reset" value=" Clear">
+<FORM><INPUT TYPE=button VALUE="Go Back" onclick=window.history.back()></FORM>
+</form>
+</center>
+</body>
+</html>

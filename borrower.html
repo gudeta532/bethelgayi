@@ -1,0 +1,155 @@
+<html>
+<head>
+<script>
+ function validate()
+  {
+      var testBorrow_ID =/^([a-z]|[0-9])*$/;
+      var Borrow_ID = document.check.Borrow_ID.value;
+	  if(Borrow_ID == "Borrow_ID" || Borrow_ID == ""){
+          alert("Enter Borrow ID");
+		  return false;
+	  }
+	  if(testBorrow_ID.test(Borrow_ID)){
+     	   alert("Enter your Correct Borrow ID");
+		   return false;
+	  }
+	   var testusertype =/^([a-z]|[A-Z])*$/;
+      var usertype = document.check.usertype.value;
+	  if(usertype == "usertype" || usertype == ""){
+          alert("Enter usertype");
+		  return false;
+	  }
+	  if(!testusertype.test(usertype)){
+     	   alert("Enter your Correct usertype");
+		   return false;
+	  }
+	  
+	  var testdormnumber =/^([a-z]|[0-9])*$/;
+      var dormnumber = document.check.dormnumber.value;
+	  if(dormnumber == "dormnumber" || dormnumber == ""){
+          alert("Enter dormnumber");
+		  return false;
+	  }
+	  if(!testdormnumber.test(dormnumber)){
+     	   alert("Enter your Correct dormnumber");
+		   return false;
+	  }
+	  var testFirstName =/^([a-z]|[A-Z])*$/;
+      var FirstName = document.check.FirstName.value;
+	  if(FirstName == "FirstName" || FirstName == ""){
+          alert("Enter FirstName");
+		  return false;
+	  }
+	  if(!testFirstName.test(FirstName)){
+     	   alert("Enter your Correct FirstName");
+		   return false;
+	  }
+	  var testLastName =/^([a-z]|[A-Z])*$/;
+      var LastName = document.check.LastName.value;
+	  if(LastName == "LastName" || LastName == ""){
+          alert("Enter LastName");
+		  return false;
+	  }
+	  if(!testLastName.test(LastName)){
+     	   alert("Enter your Correct LastName");
+		   return false;
+	  }
+	  var testDepartment =/^([a-z]|[A-Z])*$/;
+      var Department = document.check.Department.value;
+	  if(Department == "Department" || Department == ""){
+          alert("Enter Department");
+		  return false;
+	  }
+	  if(!testDepartment.test(Department)){
+     	   alert("Enter your Correct Department");
+		   return false;
+	  }
+	  var testSex =/^([a-z]|[A-Z])*$/;
+      var Sex = document.check.Sex.value;
+	  if(Sex == "Sex" || Sex == ""){
+          alert("please choose Sex");
+		  return false;
+	  }
+	  if(!testSex.test(Sex)){
+     	   alert("please choose Sex");
+		   return false;
+	  }
+	  
+  }
+  
+</script>
+
+</head>
+<fieldset>
+ <body>
+  <body bgcolor="#ooffooff"text="black">
+	
+    <legend><h6><u>borrow Registration</U></h6></legend>
+	<form  action="borrower.php" method="post" name="check" onsubmit="return validate();">
+	<table border="0" width="20px" height="10px" align="center">
+	<br>
+	    <tr>
+		  <td>
+		    <font color="black"> BorrowID:</font>
+		  </td>
+		  
+		  <td>
+		    <input type="text"  name="Borrow_ID" size="20"/>
+		  </td>
+		</tr>
+		<tr>
+		  <td>
+		     <font color="black">BorrowDate:</font>
+		  </td>
+		  <td>
+		    <input type="text"  name="Borrow_Date" size="20"/>
+		  </td>
+		</tr>
+		<tr>
+		  <td>
+		     <font color="black">ReturnDate:</font>
+		  </td>
+		  <td>
+		    <input type="text"  name="Return_Date" size="20"/>
+		  </td>
+		</tr>
+		<tr>
+		  <td>
+		     <font color="black">DueDate:</font>
+		  </td>
+		  <td>
+		    <input type="text"  name="Due_Date" size="20"/>
+		  </td>
+		</tr>
+		<tr>
+		  <td>
+		     <font color="black">Fine:</font>
+		  </td>
+		  <td>
+		    <input type="text"  name="Fine" size="20"/>
+		  </td>
+		</tr>
+		<tr>
+		  <td>
+		     <font color="black">userID:</font>
+		  </td>
+		  <td>
+		   <INPUT TYPE="TEXT" NAME="user_ID" size="20"> 
+		  </td>
+		</tr>
+		
+		<table boder="0" width="10px" height="100px" align ="center">
+	    <tr>
+		  <td>
+		      <input type="submit" value="Register"> 
+		  </td>
+		  <td>
+		     <input type ="reset" value="Cancel" style = "margin-left:60px;">
+		  </td>
+		  
+        </tr>
+       </table>		
+     </table>	 
+   </form>
+ </body>
+</html>

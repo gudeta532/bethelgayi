@@ -1,0 +1,77 @@
+<html>
+<head>
+<script>
+ function validate()
+  {
+      var testusername =/^([A-Z]|[0-9])*$/;
+      var username = document.check.username.value;
+	  if(username == "username" || username == ""){
+          alert("Enter username");
+		  return false;
+	  }
+	  if(testusername.test(username)){
+     	   alert("Enter your Correct username");
+		   return false;
+	  }
+	  
+	
+	  
+     var testpassword = /^([a-z]|[0-9])*$/;
+      var password = document.check.password.value;
+	  if(password == "password" || password == ""){
+          alert("Enter password");
+		  return false;
+	  }
+	  if(!testpassword.test(password)){
+     	   alert("Enter your Correct password");
+		   return false;
+	  }
+	  
+	  
+  }
+  
+</script>
+</head>
+<fieldset>
+ <body>
+  <body bgcolor="#ddffccff"text="black">
+	
+    <legend><h4><u>User login</U></h4></legend>
+	<form  action="login.php" method="post" name="check" onsubmit="return validate();">
+	<table border="0" width="20px" height="10px" align="center">
+	<br>
+	    <tr>
+		  <td>
+		    <font color="black"> username:</font>
+		  </td>
+		  <td>
+		    <input type="text"  name="username" size="20"/>
+		  </td>
+		</tr>
+		<tr>
+		  <td>
+		     <font color="black">password:</font>
+		  </td>
+		  <td>
+		    <input type="password"  name="password" size="20"/>
+		  </td>
+		</tr>
+		
+		  
+		</tr>
+		
+		<table boder="0" width="10px" height="100px" align ="center">
+	    <tr>
+		  <td>
+		      <input type="submit" value="Register"> 
+		  </td>
+		  <td>
+		     <input type ="reset" value="Cancel" style = "margin-left:60px;">
+		  </td>
+		  
+        </tr>
+       </table>		
+     </table>	 
+   </form>
+ </body>
+</html>

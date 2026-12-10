@@ -1,0 +1,55 @@
+
+<html>
+<head>
+<title>Book delete</title>
+<script>
+ function validate()
+  {
+      var testsearchtype =/^([a-z]|[A-Z]| )*$/;
+      var ChooseSearchType = document.check.searchtype.value;
+	  if(ChooseSearchType == "searchtype" || ChooseSearchType == ""){
+          alert(" Please Enter ChooseSearchType");
+		  return false;
+	  }
+	  if(!testsearchtype.test(ChooseSearchType)){
+     	   alert("Enter your Correct Generate Type");
+		   return false;
+	  }
+	  var testsearchterm =/^([a-z]|[A-Z]| )*$/;
+      var EnterSearchTerm = document.check.searchterm.value;
+	  if(EnterSearchTerm == "searchterm" || EnterSearchTerm == ""){
+          alert("Enter Generate Term");
+		  return false;
+	  }
+	  if(!testsearchterm.test(EnterSearchTerm)){
+     	   alert("Enter your Correct Generate Term");
+		   return false;
+	  }
+  }
+</script>
+</head>
+<center>
+<body bgcolor="#ddccff65">
+<h1>Book Delete</h1>
+<form action="deletebook.php" method="post" name= "check" onsubmit ="return validate();">
+ChooseSearchType:<br />
+<select name="searchtype">
+<option>Delete book......</option>
+<option value="bookcode">bookcode</option>
+<option value="booktitle">booktitle</option>
+<option value="author">Author</option>
+<option value="edition">Edition</option>
+<option value="price">Price</option>
+</select>
+<br />
+EnterSearchTerm:<br>
+<input type="text" name="searchterm">
+<br><br>
+<input type="submit" value="Delete">
+<INPUT TYPE="reset" value=" Clear">
+<FORM><INPUT TYPE=button VALUE="Go Back" onclick=window.history.back()></FORM>
+</form>
+</center>
+
+</body>
+</html>
